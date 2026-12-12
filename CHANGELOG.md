@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-01)
+## Unreleased (2026-12-12)
 
 <section class="features">
 
@@ -22,6 +22,7 @@
 
 <details>
 
+-   [`7349dff`](https://github.com/stdlib-js/stdlib/commit/7349dffeddd90289879f06e70acc1be8544af75b) - **style:** add missing whitespace [(#16507)](https://github.com/stdlib-js/stdlib/pull/16507) _(by Philipp Burckhardt)_
 -   [`ff9f24a`](https://github.com/stdlib-js/stdlib/commit/ff9f24a58f6622074b4ea9eb893cdb8d1526b74a) - **feat:** add C implementation for `stats/base/dists/negative-binomial/logpmf` [(#10132)](https://github.com/stdlib-js/stdlib/pull/10132) _(by Nirmal Jyoti Biswas, Philipp Burckhardt)_
 -   [`7c88159`](https://github.com/stdlib-js/stdlib/commit/7c88159a9896362c2408622adff00be3eef14420) - **test:** migrate `stats/base/dists/negative-binomial/logpmf` to ULP-based assertions [(#14199)](https://github.com/stdlib-js/stdlib/pull/14199) _(by Athan Reines)_
 -   [`29f6a68`](https://github.com/stdlib-js/stdlib/commit/29f6a6888d2d653afc0f7ea8d81bb1872fb42780) - **bench:** refactor to use string interpolation in `stats/base/dists/negative-binomial` [(#10101)](https://github.com/stdlib-js/stdlib/pull/10101) _(by Shubham, Philipp Burckhardt)_
